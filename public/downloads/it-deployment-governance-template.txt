@@ -1,0 +1,27 @@
+IT Deployment Governance Template
+
+Use this template to define governance for multi-site IT deployments.
+
+1) Roles & ownership (RACI)
+- Procurement lead:
+- Programme manager:
+- Site lead(s):
+- Service desk / operations:
+- Supplier / integrator:
+
+2) Governance artefacts
+- RAID log (risks, assumptions, issues, dependencies)
+- Change control log and approval workflow
+- Exception handling rules and escalation triggers
+
+3) Delivery cadence
+- Weekly status report cadence (date/time)
+- Dashboard visibility (what, where, who)
+- Action tracking and owners
+
+4) Evidence pack (per site)
+- Asset list
+- Proof of delivery (POD)
+- Acceptance sign-off
+- Closure evidence / handover pack
+

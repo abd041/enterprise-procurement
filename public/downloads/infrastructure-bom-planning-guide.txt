@@ -1,0 +1,23 @@
+Infrastructure BOM Planning Guide
+
+This guide helps procurement teams structure an infrastructure BOM for evaluation and governance.
+
+Recommended BOM sections
+- Compute (servers, nodes, accelerators)
+- Storage (SAN/NAS, arrays, expansion)
+- Networking (switching, routing, security)
+- Power (UPS, PDUs, ATS)
+- Racks & accessories (rails, KVM, optics)
+- Services (install coordination, testing, handover)
+
+Governance controls
+- Lead time visibility per line item
+- Substitution governance: criteria, approvals, and evidence
+- Technical schedule alignment: model numbers, specs, compliance notes
+- RMA governance and warranty coverage alignment
+
+Evaluation-ready outputs
+- Consolidated pricing schedule aligned to tender template
+- Assumptions and exclusions clearly stated
+- Delivery sequencing and acceptance checkpoints
+

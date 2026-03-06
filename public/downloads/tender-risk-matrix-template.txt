@@ -1,0 +1,13 @@
+Tender Risk Matrix Template
+
+Risk ID | Risk description | Likelihood | Impact | Owner | Mitigation | Status | Evidence
+
+R-001 | Lead time risk for critical items | Medium | High | Supplier | Confirm lead times; alternatives approved via governance | Open | Lead time schedule
+R-002 | Site access constraints | Low | Medium | Client | Confirm site windows; escalation path | Open | Site readiness checklist
+R-003 | Change scope during rollout | Medium | Medium | PM | Change control; impact assessment | Open | Change log
+R-004 | Acceptance delays | Medium | Medium | Site lead | Clear acceptance criteria; sign-off plan | Open | Acceptance pack
+
+Notes
+- Update cadence: weekly
+- Escalation triggers: high impact risks or blockers > 48h
+

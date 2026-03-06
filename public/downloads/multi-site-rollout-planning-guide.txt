@@ -1,0 +1,22 @@
+Multi-Site Rollout Planning Guide
+
+1) Rollout sequencing
+- Define waves (by region, site type, readiness)
+- Lock key dependencies (access, power, cabling, local approvals)
+- Align to change windows and business constraints
+
+2) Site readiness
+- Site contacts and access procedures
+- Network readiness and pre-requisites
+- Storage and staging constraints
+
+3) Exception handling
+- Define exception categories and owners
+- Escalation path and SLA targets
+- Remediation workflow and evidence
+
+4) Reporting and evidence
+- Asset lists, POD, acceptance sign-off per site
+- Dashboard for status, issues, and closure
+- Closure evidence pack and handover
+

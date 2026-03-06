@@ -1,0 +1,29 @@
+Tender Evaluation Checklist (Enterprise IT / Data Centre)
+
+Use this checklist to structure evaluation, scoring, and governance for IT and infrastructure tenders.
+
+1) Scope & requirements
+- Confirm in-scope services, products, and deliverables
+- Identify site count, locations, rollout windows, and dependencies
+- Define acceptance criteria and handover requirements
+
+2) Compliance & assurance
+- Request compliance matrix mapping to tender questions
+- Validate policies: ESG, Modern Slavery, information security, insurance
+- Confirm supplier assurance and supply chain transparency approach
+
+3) Commercial schedules
+- Pricing schedules aligned to evaluation template
+- Lead times, assumptions, and substitution governance
+- SLA options and escalation paths
+
+4) Governance & reporting
+- RAID log approach and change control
+- Reporting cadence, samples, and dashboard visibility
+- Evidence pack requirements (POD, sign-off, closure)
+
+5) Risk controls
+- Delivery risk mitigation narratives
+- Continuity and spares strategy
+- Audit-ready documentation and record keeping
+

@@ -1,0 +1,21 @@
+SLA Options Evaluation Guide
+
+Key elements to evaluate
+- Response targets (P1/P2/P3)
+- Resolution targets and restoration definitions
+- Escalation paths and named ownership
+- Maintenance windows and change governance
+- Reporting cadence and dashboard outputs
+
+Procurement questions to ask
+- What assumptions are embedded in the SLA?
+- How are exceptions handled and reported?
+- What evidence is provided (samples)?
+- What is the service continuity model?
+
+Outputs to request
+- SLA options pack
+- Escalation model
+- Reporting samples
+- Governance model (RACI / roles)
+
