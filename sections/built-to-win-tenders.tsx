@@ -1,30 +1,11 @@
 import Link from "next/link";
 
-const FEATURES = [
-  {
-    title: "Dedicated Bid Management Office",
-    description: "Experienced bid managers who understand complex ITT and RFP requirements.",
-  },
-  {
-    title: "Programme governance (RAIDs, change control)",
-    description: "Structured approval, sign-off and change control throughout the bid.",
-  },
-  {
-    title: "Supply chain assurance",
-    description: "Verified, framework-aligned suppliers with full visibility and traceability.",
-  },
-  {
-    title: "Multi-site rollout capability",
-    description: "UK and Germany delivery with coordinated installation and handover.",
-  },
-  {
-    title: "SLA support structures",
-    description: "Defined service levels, escalation paths and regular reporting.",
-  },
-  {
-    title: "Audit-ready documentation",
-    description: "Compliance evidence and documentation aligned to your audit requirements.",
-  },
+const ADVANTAGES = [
+  "Experienced enterprise IT specialists",
+  "Strong cybersecurity architecture capability",
+  "Scalable supply chain partnerships",
+  "Structured procurement documentation",
+  "Reliable UK and EU technology delivery",
 ];
 
 function CheckIcon() {
@@ -47,13 +28,9 @@ export interface BuiltToWinTendersProps {
 }
 
 /**
- * "Built to Win Large Tenders" section with icon bullet rows in two columns.
+ * "Why Organisations Work With Us" section with bullet list and closing paragraph.
  */
 export function BuiltToWinTenders({ className = "" }: BuiltToWinTendersProps) {
-  const mid = Math.ceil(FEATURES.length / 2);
-  const leftColumn = FEATURES.slice(0, mid);
-  const rightColumn = FEATURES.slice(mid);
-
   return (
     <section
       className={`bg-slate-50 py-[120px] dark:bg-slate-900/30 ${className}`.trim()}
@@ -65,55 +42,36 @@ export function BuiltToWinTenders({ className = "" }: BuiltToWinTendersProps) {
             id="built-to-win-title"
             className="text-3xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-[36px]"
           >
-            Built to Win Large Tenders
+            Why Organisations Work With Us
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg lg:mt-5">
-            We combine deep procurement experience with structured processes to deliver
-            high-quality, compliant tender responses on time.
+            Organisations choose us because we combine enterprise technology expertise with structured procurement governance.
           </p>
         </div>
-        <div className="mx-auto mt-14 grid max-w-4xl gap-x-12 gap-y-10 sm:mt-16 sm:grid-cols-2 lg:gap-x-16 lg:gap-y-12">
-          <ul className="space-y-8 sm:space-y-10" aria-label="Key capabilities">
-            {leftColumn.map((feature, index) => (
+        <div className="mx-auto mt-14 max-w-2xl lg:max-w-3xl sm:mt-16">
+          <p className="text-center text-base font-medium text-slate-700 dark:text-slate-300 sm:text-lg">
+            Key advantages include:
+          </p>
+          <ul className="mt-6 space-y-4 sm:space-y-5" aria-label="Key advantages">
+            {ADVANTAGES.map((item, index) => (
               <li key={index} className="flex gap-4 sm:gap-5">
                 <span className="mt-0.5" aria-hidden>
                   <CheckIcon />
                 </span>
-                <div className="min-w-0 flex-1">
-                  <h3 className="text-lg font-semibold leading-snug text-slate-900 dark:text-white">
-                    {feature.title}
-                  </h3>
-                  <p className="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">
-                    {feature.description}
-                  </p>
-                </div>
+                <span className="text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg">{item}</span>
               </li>
             ))}
           </ul>
-          <ul className="space-y-8 sm:space-y-10" aria-label="Key capabilities">
-            {rightColumn.map((feature, index) => (
-              <li key={index} className="flex gap-4 sm:gap-5">
-                <span className="mt-0.5" aria-hidden>
-                  <CheckIcon />
-                </span>
-                <div className="min-w-0 flex-1">
-                  <h3 className="text-lg font-semibold leading-snug text-slate-900 dark:text-white">
-                    {feature.title}
-                  </h3>
-                  <p className="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">
-                    {feature.description}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <p className="mt-10 text-center text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg">
+            Our goal is to support organisations with secure, compliant and scalable technology procurement programmes.
+          </p>
         </div>
         <div className="mt-12 text-center sm:mt-14 lg:mt-16">
           <Link
-            href="/tenders"
+            href="/book"
             className="inline-flex rounded-lg bg-slate-900 px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
           >
-            Submit a tender pack
+            Book Consultation
           </Link>
         </div>
       </div>

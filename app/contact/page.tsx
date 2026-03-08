@@ -25,8 +25,10 @@ export default function ContactPage() {
   return (
     <>
       <HeroSection
-        title="Submit Tender Documents Securely (UK + Western Europe)"
-        subtitle="Upload IT infrastructure tender packs or procurement documentation for rapid review by our bid office."
+        title="Contact Our Enterprise Solutions Team"
+        subtitle="If you are planning a technology procurement programme or infrastructure project, our team can support you with consultation, pricing and procurement guidance. Speak with our specialists to discuss: enterprise hardware procurement • infrastructure upgrades • cybersecurity solutions • procurement support."
+        primaryAction={{ label: "Book Consultation", href: "/book" }}
+        secondaryAction={{ label: "Request Pricing", href: "/contact" }}
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="logistics"
       />
@@ -141,8 +143,9 @@ export default function ContactPage() {
       {/* Section 8: Final CTA */}
       <CTASection
         title="Need a Procurement Strategy Call?"
-        description="Book a consultation to review tender documentation, compliance requirements and delivery governance."
-        primaryAction={{ label: "Book Procurement Call", href: "/book" }}
+        description="Book a consultation to discuss enterprise hardware procurement, infrastructure upgrades, cybersecurity solutions and procurement support."
+        primaryAction={{ label: "Book Consultation", href: "/book" }}
+        secondaryAction={{ label: "Request Pricing", href: "/contact" }}
         variant="gradient"
         size="large"
         className="py-[160px]!"

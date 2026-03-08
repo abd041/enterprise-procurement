@@ -1,9 +1,9 @@
-const ASSURANCE_CARDS = [
-  { title: "Framework-ready packs on request" },
-  { title: "Tender response governance model" },
-  { title: "SLA options and escalation paths" },
-  { title: "Reporting samples available" },
-  { title: "UK + Germany delivery capability" },
+const ASSURANCE_BULLETS = [
+  "Compliance documentation packs",
+  "Supplier governance models",
+  "Service level agreement frameworks",
+  "Reporting templates for enterprise environments",
+  "Procurement due diligence documentation",
 ];
 
 export interface ProcurementAssuranceSectionProps {
@@ -15,11 +15,11 @@ export interface ProcurementAssuranceSectionProps {
 }
 
 /**
- * Procurement Assurance section with 5 cards in a responsive grid.
+ * Procurement Assurance section: intro paragraph, bullet list and closing sentence.
  */
 export function ProcurementAssuranceSection({
   title = "Procurement Assurance",
-  subtitle,
+  subtitle = "Our delivery model is structured to support organisations operating within enterprise procurement and public sector governance frameworks.",
   className = "",
 }: ProcurementAssuranceSectionProps) {
   return (
@@ -41,37 +41,21 @@ export function ProcurementAssuranceSection({
             </p>
           )}
         </div>
-        <div className="mt-14 grid grid-cols-1 gap-8 sm:mt-16 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5" style={{ gap: "32px" }}>
-          {ASSURANCE_CARDS.map((card, index) => (
-            <div
-              key={index}
-              className="flex flex-col rounded-[12px] border border-slate-200/80 bg-white p-7 transition-all duration-200 hover:-translate-y-1.5 dark:border-slate-800 dark:bg-slate-900/50"
-              style={{ boxShadow: "0 8px 24px rgba(0,0,0,0.08)" }}
-            >
-              <span
-                className="mb-5 flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300"
-                aria-hidden
-              >
-                <svg
-                  className="h-8 w-8"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  strokeWidth={2}
-                  aria-hidden
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    d="M5 13l4 4L19 7"
-                  />
-                </svg>
-              </span>
-              <h3 className="text-xl font-semibold text-slate-900 dark:text-white sm:text-2xl">
-                {card.title}
-              </h3>
-            </div>
-          ))}
+        <div className="mx-auto mt-14 max-w-2xl lg:max-w-3xl sm:mt-16">
+          <p className="text-center text-base text-slate-700 dark:text-slate-300 sm:text-lg">
+            We provide procurement-ready documentation including:
+          </p>
+          <ul className="mt-6 space-y-3 text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg" role="list">
+            {ASSURANCE_BULLETS.map((item, index) => (
+              <li key={index} className="flex gap-3">
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500 dark:bg-emerald-400" aria-hidden />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-8 text-center text-base leading-relaxed text-slate-600 dark:text-slate-400 sm:text-lg">
+            These resources help procurement teams evaluate suppliers efficiently while maintaining transparency and compliance.
+          </p>
         </div>
       </div>
     </section>

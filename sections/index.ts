@@ -19,6 +19,9 @@ export type { EnterpriseDeliveryGovernanceProps } from "./enterprise-delivery-go
 export { SectorCoverageSection } from "./sector-coverage-section";
 export type { SectorCoverageSectionProps } from "./sector-coverage-section";
 
+export { CybersecuritySection } from "./cybersecurity-section";
+export type { CybersecuritySectionProps } from "./cybersecurity-section";
+
 export { CaseStudiesPreview } from "./case-studies-preview";
 export type { CaseStudiesPreviewProps } from "./case-studies-preview";
 

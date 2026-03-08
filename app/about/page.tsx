@@ -130,8 +130,8 @@ export default function About() {
   return (
     <>
       <HeroSection
-        title="Procurement-First. Enterprise-Scale. UK and Germany Delivery Capability."
-        subtitle="Enterprise Procurement is designed for organisations that procure at scale — where documentation, governance, service continuity and delivery assurance determine tender outcomes."
+        title="About Our Company"
+        subtitle="We are an enterprise IT procurement and cybersecurity solutions provider supporting organisations across the UK and Europe. Our team combines deep expertise in enterprise technology infrastructure, cybersecurity architecture and procurement governance. With extensive industry experience, we help organisations deploy secure and scalable technology solutions while maintaining strong compliance and operational resilience."
         primaryAction={{ label: "Book an Executive Procurement Call", href: "/book" }}
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="large"
