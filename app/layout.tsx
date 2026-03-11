@@ -21,26 +21,26 @@ export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
     default:
-      "Enterprise IT & Data Centre Procurement | UK & Western Europe Tenders",
+      "Enterprise IT Infrastructure, Hardware and Technology Supply",
     template: "%s | Enterprise Procurement",
   },
   description:
-    "Enterprise-grade IT procurement, tender response and data centre supply for UK and Western Europe. Framework-ready packs, 4-hour response and compliance support.",
+    "Enterprise technology supplier providing hardware, infrastructure, software and managed IT services with structured delivery governance for procurement-led organisations across the UK and Europe.",
   keywords: [
-    "enterprise IT procurement",
-    "data centre procurement",
-    "tender response",
-    "UK procurement",
-    "framework procurement",
-    "IT supply",
+    "enterprise IT infrastructure",
+    "hardware supply",
+    "data centre infrastructure",
+    "enterprise software licensing",
+    "managed IT services",
+    "procurement-ready supplier",
   ],
   openGraph: {
     type: "website",
     locale: "en_GB",
     siteName: "Enterprise Procurement",
-    title: "Enterprise IT & Data Centre Procurement | UK & Western Europe Tenders",
+    title: "Enterprise IT Infrastructure, Hardware and Technology Supply",
     description:
-      "Enterprise-grade IT procurement, tender response and data centre supply. Framework-ready packs and 4-hour response.",
+      "Enterprise technology supplier providing hardware, infrastructure, software and managed IT services with clear supplier documentation and structured delivery governance for procurement-led organisations.",
   },
   twitter: {
     card: "summary_large_image",

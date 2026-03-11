@@ -31,9 +31,9 @@ const FOOTER_SECTIONS = [
   {
     title: "Engage",
     links: [
-      { href: "/book", label: "Book a Call" },
-      { href: "/contact", label: "Contact" },
-      { href: "/tenders", label: "Submit Tender" },
+      { href: "/contact", label: "Request Capability Statement" },
+      { href: "/book", label: "Book Intro Call" },
+      { href: "/contact", label: "Contact Sales" },
     ],
   },
 ];
@@ -55,7 +55,7 @@ export function Footer() {
               Enterprise Procurement
             </Link>
             <p className="mt-3 max-w-xs text-sm text-slate-600 dark:text-slate-400">
-              Enterprise-grade procurement solutions for hardware, software, and services.
+              Enterprise technology supplier providing hardware, infrastructure, software and IT services across procurement-led organisations.
             </p>
           </div>
 

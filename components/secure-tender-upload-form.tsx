@@ -51,7 +51,7 @@ export function SecureTenderUploadForm({
   onSubmit,
   maxFileSize = DEFAULT_MAX_SIZE,
   accept = ".pdf,.doc,.docx,.xls,.xlsx",
-  submitLabel = "Submit Tender Pack",
+  submitLabel = "Request Supplier Information",
   confirmationMessage,
   className = "",
 }: SecureTenderUploadFormProps) {

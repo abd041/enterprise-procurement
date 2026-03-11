@@ -1,155 +1,170 @@
 import type { Metadata } from "next";
-import { CTASection, HeroSection, ProcurementPacksPanel, SecureTenderUploadForm } from "@/components";
+import Link from "next/link";
+import { HeroSection } from "@/components";
 import { createPageMetadata } from "@/lib/seo";
-import { TenderExplainer } from "@/components";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Contact | Submit Tender Pack Securely | Response in 4 Hours",
+  title: "CONTACT OUR ENTERPRISE TEAM",
   description:
-    "Securely submit IT and data centre tender packs. Procurement support across UK and Western Europe including Germany deployments. Response in 4 hours.",
+    "Speak with us about hardware, infrastructure, software and managed service requirements. Our team can provide supplier information, capability documentation and structured engagement options for procurement-led organisations.",
   path: "/contact",
 });
 
 const HERO_BACKGROUND =
   "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1920&q=85";
 
-const ASSURANCE_ITEMS = [
-  "Framework-ready packs on request",
-  "Tender response governance model",
-  "SLA options and escalation paths",
-  "Reporting samples available",
-  "UK + Germany delivery capability",
-] as const;
-
 export default function ContactPage() {
   return (
     <>
       <HeroSection
-        title="Contact Our Enterprise Solutions Team"
-        subtitle="If you are planning a technology procurement programme or infrastructure project, our team can support you with consultation, pricing and procurement guidance. Speak with our specialists to discuss: enterprise hardware procurement • infrastructure upgrades • cybersecurity solutions • procurement support."
-        primaryAction={{ label: "Book Consultation", href: "/book" }}
-        secondaryAction={{ label: "Request Pricing", href: "/contact" }}
+        title="CONTACT OUR ENTERPRISE TEAM"
+        subtitle="Speak with us about current or upcoming technology procurement, infrastructure projects or managed service requirements. Our team can provide supplier information, capability documentation and engagement options aligned to procurement-led buying environments."
+        primaryAction={{ label: "Send Enquiry", href: "#contact-form" }}
+        secondaryAction={{ label: "Book Intro Call", href: "/book" }}
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="logistics"
       />
 
-      {/* Section 2: Direct Procurement Contacts */}
-      <section className="py-[120px]" aria-labelledby="direct-contacts-title">
-        <div className="mx-auto max-w-[1200px] px-6 lg:px-8">
-          <div className="mx-auto max-w-3xl text-center">
+      <section
+        id="contact-form"
+        className="bg-slate-50 py-16 dark:bg-slate-900/30 sm:py-20 lg:py-24"
+        aria-labelledby="contact-form-title"
+      >
+        <div className="mx-auto max-w-[900px] px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
             <h2
-              id="direct-contacts-title"
-              className="text-3xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-[36px]"
+              id="contact-form-title"
+              className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl"
             >
-              Direct Procurement Contacts
+              Send an enquiry
             </h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
+              Provide a short overview of your organisation and requirements and
+              our team will respond with relevant supplier information or next
+              steps.
+            </p>
           </div>
 
-          <div
-            className="mx-auto mt-12 max-w-3xl rounded-[12px] border border-slate-200/80 bg-white p-[22px] dark:border-slate-800 dark:bg-slate-900/50 sm:p-7"
-            style={{ boxShadow: "0 12px 32px rgba(0,0,0,0.08)" }}
-          >
-            <dl className="grid gap-6 sm:grid-cols-3">
+          <form className="mt-8 space-y-6">
+            <div className="grid gap-6 sm:grid-cols-2">
               <div>
-                <dt className="text-sm font-semibold text-slate-900 dark:text-white">Tender Desk Email</dt>
-                <dd className="mt-1 text-sm leading-[1.7] text-[#6b7280] dark:text-slate-400">
-                  [Tender Email]
-                </dd>
+                <label
+                  htmlFor="organisation-name"
+                  className="block text-sm font-medium text-slate-700 dark:text-slate-300"
+                >
+                  Organisation Name
+                </label>
+                <input
+                  id="organisation-name"
+                  name="organisationName"
+                  type="text"
+                  autoComplete="organization"
+                  className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-slate-500 focus:outline-none focus:ring-1 focus:ring-slate-500 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
+                />
               </div>
-              <div>
-                <dt className="text-sm font-semibold text-slate-900 dark:text-white">Phone</dt>
-                <dd className="mt-1 text-sm leading-[1.7] text-[#6b7280] dark:text-slate-400">[Phone]</dd>
-              </div>
-              <div>
-                <dt className="text-sm font-semibold text-slate-900 dark:text-white">Office Address</dt>
-                <dd className="mt-1 text-sm leading-[1.7] text-[#6b7280] dark:text-slate-400">[UK Address]</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
 
-      {/* Section 3 + 4 + 7: Main contact layout (form + assurance sidebar) */}
-      <section className="py-[120px] bg-slate-50 dark:bg-slate-900/30" aria-labelledby="upload-title">
-        <div className="mx-auto max-w-[1200px] px-6 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-[1fr,360px] lg:items-start lg:gap-16">
-            <div>
-              {/* Section 7: Secure Tender Document Upload */}
-              <div id="upload" className="scroll-mt-24">
-                <h2
-                  id="upload-title"
-                  className="text-3xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-[36px]"
+              <div>
+                <label
+                  htmlFor="contact-name"
+                  className="block text-sm font-medium text-slate-700 dark:text-slate-300"
                 >
-                  Secure Tender Document Upload
-                </h2>
-                <div
-                  className="mt-6 rounded-[12px] border border-slate-200/80 bg-[#f7f9fc] p-6 text-center dark:border-slate-800 dark:bg-slate-900/40 sm:p-7"
-                  style={{ boxShadow: "0 12px 32px rgba(0,0,0,0.06)" }}
-                >
-                  <p className="text-base font-semibold text-slate-900 dark:text-white">
-                    Deadline approaching? Emergency tender support available.
-                  </p>
-                </div>
-
-                <div
-                  className="mt-8 rounded-[12px] border border-slate-200/80 bg-white p-[22px] dark:border-slate-800 dark:bg-slate-900/50 sm:p-7"
-                  style={{ boxShadow: "0 14px 36px rgba(0,0,0,0.08)" }}
-                >
-                  <SecureTenderUploadForm
-                    submitLabel="Submit Tender Pack"
-                    confirmationMessage="We respond within 4 business hours (Mon–Fri) with clarifications, next steps and a structured response plan including mobilisation and SLA options."
-                  />
-                </div>
+                  Contact Name
+                </label>
+                <input
+                  id="contact-name"
+                  name="contactName"
+                  type="text"
+                  autoComplete="name"
+                  className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-slate-500 focus:outline-none focus:ring-1 focus:ring-slate-500 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
+                />
               </div>
             </div>
 
-            {/* Section 4: Procurement Assurance sidebar */}
-            <aside
-              className="rounded-[12px] border border-slate-200/80 bg-white p-[22px] dark:border-slate-800 dark:bg-slate-900/50 sm:p-7"
-              style={{ boxShadow: "0 14px 36px rgba(0,0,0,0.08)" }}
-              aria-labelledby="assurance-title"
-            >
-              <h3 id="assurance-title" className="text-[22px] font-semibold tracking-tight text-slate-900 dark:text-white">
-                Procurement Assurance
-              </h3>
-              <ul className="mt-5 space-y-3" role="list">
-                {ASSURANCE_ITEMS.map((item) => (
-                  <li key={item} className="flex gap-3 text-sm leading-[1.7] text-[#6b7280] dark:text-slate-400 sm:text-base">
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" aria-hidden />
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          </div>
+            <div className="grid gap-6 sm:grid-cols-2">
+              <div>
+                <label
+                  htmlFor="work-email"
+                  className="block text-sm font-medium text-slate-700 dark:text-slate-300"
+                >
+                  Work Email
+                </label>
+                <input
+                  id="work-email"
+                  name="workEmail"
+                  type="email"
+                  autoComplete="email"
+                  className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-slate-500 focus:outline-none focus:ring-1 focus:ring-slate-500 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="phone-number"
+                  className="block text-sm font-medium text-slate-700 dark:text-slate-300"
+                >
+                  Phone Number
+                </label>
+                <input
+                  id="phone-number"
+                  name="phoneNumber"
+                  type="tel"
+                  autoComplete="tel"
+                  className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-slate-500 focus:outline-none focus:ring-1 focus:ring-slate-500 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                htmlFor="requirement-type"
+                className="block text-sm font-medium text-slate-700 dark:text-slate-300"
+              >
+                Requirement Type
+              </label>
+              <select
+                id="requirement-type"
+                name="requirementType"
+                className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-slate-500 focus:outline-none focus:ring-1 focus:ring-slate-500 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
+                defaultValue=""
+              >
+                <option value="" disabled>
+                  Select an option
+                </option>
+                <option value="hardware">Hardware supply</option>
+                <option value="data-centre">Data centre infrastructure</option>
+                <option value="software">Software licensing</option>
+                <option value="managed-services">Managed IT services</option>
+                <option value="general">General procurement enquiry</option>
+              </select>
+            </div>
+
+            <div>
+              <label
+                htmlFor="message"
+                className="block text-sm font-medium text-slate-700 dark:text-slate-300"
+              >
+                Message
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows={4}
+                className="mt-1 block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-slate-500 focus:outline-none focus:ring-1 focus:ring-slate-500 dark:border-slate-600 dark:bg-slate-900 dark:text-white"
+              />
+            </div>
+
+            <div className="flex flex-wrap items-center gap-4">
+              <button
+                type="submit"
+                className="inline-flex items-center justify-center rounded-[10px] bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-900 focus-visible:ring-offset-2 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
+              >
+                Send Enquiry
+              </button>
+            </div>
+          </form>
         </div>
       </section>
-
-      {/* Section 5: Tender submission explainer */}
-      <TenderExplainer
-        title="How Tender Submission Works"
-        subtitle="Upload your pack, we review and respond—with a clear response plan within 4 hours (Mon–Fri)."
-        className="bg-white dark:bg-slate-950"
-      />
-
-      {/* Section 6: Request packs panel */}
-      <ProcurementPacksPanel
-        title="Request Procurement Assurance Packs"
-        description="Request sample packs to support your tender and procurement assurance requirements."
-        className="rounded-none! border-x-0"
-        variant="refined"
-      />
-
-      {/* Section 8: Final CTA */}
-      <CTASection
-        title="Need a Procurement Strategy Call?"
-        description="Book a consultation to discuss enterprise hardware procurement, infrastructure upgrades, cybersecurity solutions and procurement support."
-        primaryAction={{ label: "Book Consultation", href: "/book" }}
-        secondaryAction={{ label: "Request Pricing", href: "/contact" }}
-        variant="gradient"
-        size="large"
-        className="py-[160px]!"
-      />
     </>
   );
 }
+

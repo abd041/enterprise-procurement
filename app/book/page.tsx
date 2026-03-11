@@ -3,9 +3,9 @@ import { CTASection, HeroSection } from "@/components";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Book a Procurement Call | IT + Data Centre Tender Support",
+  title: "Book Introduction Call | Enterprise Technology Supply",
   description:
-    "Book a procurement strategy call for UK and European tenders, including Germany deployments. Tender readiness, compliance, pricing schedules and SLAs.",
+    "Book an introduction call with our enterprise team to discuss hardware supply, infrastructure programmes, software licensing or managed IT services.",
   path: "/book",
 });
 
@@ -20,7 +20,7 @@ const IS_CALENDLY_CONFIGURED =
 
 const TRUST_ITEMS = [
   {
-    label: "Bid Office",
+    label: "Enterprise Procurement Support",
     icon: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z",
   },
   {
@@ -61,8 +61,8 @@ export default function BookPage() {
     <>
       {/* Section 1: Hero */}
       <HeroSection
-        title="Book a Procurement Strategy Call (UK + Western Europe)"
-        subtitle="Discuss tender readiness, procurement strategy, compliance documentation and delivery governance with our bid office."
+        title="Book an Introduction Call With Our Enterprise Team"
+        subtitle="Discuss upcoming hardware supply, data centre infrastructure, software licensing or managed IT services requirements with our enterprise team."
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="logistics"
       />
@@ -71,15 +71,14 @@ export default function BookPage() {
       <section className="py-[120px]" aria-labelledby="calendly-title">
         <div className="mx-auto max-w-[1200px] px-6 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h2
+              <h2
               id="calendly-title"
               className="text-3xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-[36px]"
             >
               Schedule a Procurement Strategy Call
             </h2>
-            <p className="mt-4 text-base leading-[1.7] text-[#6b7280] dark:text-slate-400 sm:text-lg">
-              Use the scheduler below to book a call with our bid office. We’ll cover tender readiness,
-              compliance packs, pricing schedules, SLAs and delivery governance.
+              <p className="mt-4 text-base leading-[1.7] text-[#6b7280] dark:text-slate-400 sm:text-lg">
+              Use the scheduler below to book an introduction call with our enterprise team. We’ll cover supplier capability, delivery governance, commercial structures and service options.
             </p>
           </div>
 
@@ -166,9 +165,9 @@ export default function BookPage() {
 
       {/* Section 5: Final CTA */}
       <CTASection
-        title="Prefer to upload first?"
-        description="Submit your tender documentation and our bid office will review it before the consultation."
-        primaryAction={{ label: "Submit Your Tender Pack", href: "/contact#upload" }}
+        title="Prefer to send details first?"
+        description="Share your technology requirements with our enterprise team ahead of the introduction call."
+        primaryAction={{ label: "Request Supplier Information", href: "/contact" }}
         variant="gradient"
         size="large"
         className="py-[160px]!"

@@ -17,11 +17,11 @@ const NAV_LINKS = [
 ] as const;
 
 const PRIMARY_CTAS = [
-  { href: "/tenders", label: "Submit Tender Pack" },
-  { href: "/book", label: "Book Procurement Call" },
+  { href: "/contact", label: "Request Capability Statement" },
+  { href: "/book", label: "Book Introduction Call" },
 ];
 
-const REQUEST_PACKS = { href: "/contact", label: "Request Packs" };
+const REQUEST_PACKS = { href: "/contact", label: "Request Supplier Information" };
 
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);

@@ -27,3 +27,9 @@ export type { CaseStudiesPreviewProps } from "./case-studies-preview";
 
 export { ResourceHubPreview } from "./resource-hub-preview";
 export type { ResourceHubPreviewProps } from "./resource-hub-preview";
+
+export { SupplierAssuranceBar } from "./supplier-assurance-bar";
+export { SupplierInformationPanel } from "./supplier-information-panel";
+export { DeliveryGovernanceIconsSection } from "./delivery-governance-icons-section";
+export { ProcurementTrustFooter } from "./procurement-trust-footer";
+export { ProcurementTimeline } from "./procurement-timeline";
