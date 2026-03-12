@@ -5,7 +5,7 @@ const ICON_CLASSES =
 
 export function DeliveryGovernanceIconsSection() {
   return (
-    <SectionContainer as="section" ariaLabel="Enterprise delivery governance">
+    <SectionContainer>
       <div className="mx-auto max-w-4xl text-center">
         <h2 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
           Enterprise Delivery Governance

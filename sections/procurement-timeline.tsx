@@ -10,10 +10,7 @@ const STEPS = [
 
 export function ProcurementTimeline() {
   return (
-    <SectionContainer
-      as="section"
-      ariaLabel="Supplier engagement process timeline"
-    >
+    <SectionContainer>
       <div className="mx-auto max-w-3xl text-center">
         <h2 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
           Supplier Engagement Process

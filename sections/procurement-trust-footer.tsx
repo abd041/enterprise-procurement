@@ -3,7 +3,7 @@ import { SectionContainer } from "@/components";
 
 export function ProcurementTrustFooter() {
   return (
-    <SectionContainer as="section" ariaLabel="Built for enterprise procurement">
+    <SectionContainer>
       <div className="rounded-[16px] border border-slate-200/80 bg-[#f7f9fc] px-6 py-10 text-center shadow-sm dark:border-slate-800 dark:bg-slate-900/60 sm:px-10 sm:py-12">
         <h2 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
           Built for Enterprise Procurement

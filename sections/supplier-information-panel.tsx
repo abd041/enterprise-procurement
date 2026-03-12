@@ -3,7 +3,7 @@ import { SectionContainer } from "@/components";
 
 export function SupplierInformationPanel() {
   return (
-    <SectionContainer as="aside" ariaLabel="Supplier information panel">
+    <SectionContainer>
       <div className="rounded-[12px] border border-slate-200/80 bg-white p-[22px] shadow-sm dark:border-slate-800 dark:bg-slate-900/70 sm:p-7">
         <h2 className="text-[22px] font-semibold tracking-tight text-slate-900 dark:text-white">
           Supplier Information

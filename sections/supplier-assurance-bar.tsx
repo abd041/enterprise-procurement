@@ -2,7 +2,7 @@ import { SectionContainer } from "@/components";
 
 export function SupplierAssuranceBar() {
   return (
-    <SectionContainer as="section" ariaLabel="Trusted enterprise technology supplier">
+    <SectionContainer>
       <div className="rounded-[12px] border border-slate-200/80 bg-white px-6 py-8 shadow-sm dark:border-slate-800 dark:bg-slate-900/60 sm:px-8 sm:py-10">
         <div className="mx-auto max-w-[1200px]">
           <h2 className="text-center text-[26px] font-semibold tracking-tight text-slate-900 dark:text-white sm:text-[30px]">
