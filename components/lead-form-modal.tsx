@@ -20,7 +20,7 @@ export function LeadFormModal({
   title,
   description,
   onSubmit,
-  submitLabel = "Request pack",
+  submitLabel = "Request Supplier Information",
 }: LeadFormModalProps) {
   useEffect(() => {
     if (!isOpen) return;

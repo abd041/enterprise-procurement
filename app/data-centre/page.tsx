@@ -49,9 +49,9 @@ export default function DataCentrePage() {
     <>
       <HeroSection
         title="DATA CENTRE AND INFRASTRUCTURE"
-        subtitle="Enterprise data centre supply and deployment for organisations requiring reliable infrastructure. Servers, storage, networking, power and structured install coordination with long-term support."
-        primaryAction={{ label: "Request Supplier Information", href: "/contact" }}
-        secondaryAction={{ label: "Discuss a Requirement", href: "/contact" }}
+        subtitle="We support organisations upgrading or expanding enterprise data centre environments. Capabilities include infrastructure supply, rollout coordination and implementation governance."
+        primaryAction={{ label: "Book Infrastructure Call", href: "/book" }}
+        secondaryAction={{ label: "Request Capability Statement", href: "/contact" }}
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="hardware"
       />
@@ -127,23 +127,20 @@ export default function DataCentrePage() {
 
             <section aria-labelledby="dc-cta-title" className="border-t border-slate-200 pt-12 dark:border-slate-800">
               <h2 id="dc-cta-title" className="text-xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
-                Data centre enquiries
+                Discuss your data centre upgrade or infrastructure requirement.
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
-                For data centre or infrastructure requirements:
-              </p>
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link
                   href="/contact"
                   className="inline-flex items-center justify-center rounded-[10px] bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
                 >
-                  Request Supplier Information
+                  Book Infrastructure Call
                 </Link>
                 <Link
-                  href="/book"
+                  href="/contact"
                   className="inline-flex items-center justify-center rounded-[10px] border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-900 transition-colors hover:border-slate-400 dark:border-slate-600 dark:text-slate-100 dark:hover:border-slate-500"
                 >
-                  Book Introduction Call
+                  Request Capability Statement
                 </Link>
               </div>
             </section>

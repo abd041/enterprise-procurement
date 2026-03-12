@@ -5,7 +5,7 @@ import { ProcurementTrustFooter, SupplierInformationPanel } from "@/sections";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "ENTERPRISE SOFTWARE AND LICENSING",
+  title: "ENTERPRISE SOFTWARE PROCUREMENT",
   description:
     "Enterprise software licensing and subscriptions with optimisation, renewal governance and procurement-ready commercial schedules for UK and European organisations.",
   path: "/software",
@@ -44,10 +44,10 @@ export default function SoftwarePage() {
   return (
     <>
       <HeroSection
-        title="ENTERPRISE SOFTWARE AND LICENSING"
-        subtitle="Enterprise software licensing and subscriptions with optimisation, renewal governance and procurement-ready commercial schedules for organisations across the UK and Europe."
-        primaryAction={{ label: "Request Capability Statement", href: "/contact" }}
-        secondaryAction={{ label: "Discuss a Requirement", href: "/contact" }}
+        title="ENTERPRISE SOFTWARE PROCUREMENT"
+        subtitle="We help organisations source and manage enterprise software licensing across major platforms. Our focus is commercial clarity, compliance and cost optimisation."
+        primaryAction={{ label: "Request Licensing Review", href: "/contact" }}
+        secondaryAction={{ label: "Speak With Licensing Specialist", href: "/contact" }}
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="software"
       />
@@ -57,7 +57,7 @@ export default function SoftwarePage() {
           <div className="space-y-16 py-12 lg:py-0">
             <section aria-labelledby="software-overview-title">
               <h2 id="software-overview-title" className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
-                ENTERPRISE SOFTWARE AND LICENSING
+                ENTERPRISE SOFTWARE PROCUREMENT
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
                 We support organisations with enterprise software licensing, subscriptions and long-term licence management.
@@ -130,13 +130,13 @@ export default function SoftwarePage() {
                   href="/contact"
                   className="inline-flex items-center justify-center rounded-[10px] bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
                 >
-                  Request Capability Statement
+                  Request Licensing Review
                 </Link>
                 <Link
-                  href="/book"
+                  href="/contact"
                   className="inline-flex items-center justify-center rounded-[10px] border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-900 transition-colors hover:border-slate-400 dark:border-slate-600 dark:text-slate-100 dark:hover:border-slate-500"
                 >
-                  Book Introduction Call
+                  Speak With Licensing Specialist
                 </Link>
               </div>
             </section>

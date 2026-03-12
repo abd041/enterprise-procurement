@@ -67,7 +67,7 @@ export function Footer() {
               </h3>
               <ul className="mt-4 space-y-3" role="list">
                 {section.links.map(({ href, label }) => (
-                  <li key={href}>
+                  <li key={`${section.title}-${href}-${label}`}>
                     <Link
                       href={href}
                       className="text-sm text-slate-600 transition-colors hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"

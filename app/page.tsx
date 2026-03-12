@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { HeroSection } from "@/components";
 import {
   DeliveryGovernanceIconsSection,
@@ -51,6 +52,13 @@ export default function Home() {
               </div>
               <div className="mt-10 grid gap-6 sm:grid-cols-2">
                 <div className="rounded-[12px] border border-slate-200/80 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/60">
+                  <Image
+                    src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=320&q=80"
+                    alt="Enterprise laptops and infrastructure equipment in a workspace"
+                    width={320}
+                    height={200}
+                    className="mb-4 h-40 w-full rounded-[10px] object-cover"
+                  />
                   <h3 className="text-base font-semibold text-slate-900 dark:text-white">
                     Hardware &amp; Infrastructure Supply
                   </h3>
@@ -60,6 +68,13 @@ export default function Home() {
                   </p>
                 </div>
                 <div className="rounded-[12px] border border-slate-200/80 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/60">
+                  <Image
+                    src="https://images.unsplash.com/photo-1597852074816-d933c7d2b988?auto=format&fit=crop&w=320&q=80"
+                    alt="Rows of servers and networking equipment in a data centre"
+                    width={320}
+                    height={200}
+                    className="mb-4 h-40 w-full rounded-[10px] object-cover"
+                  />
                   <h3 className="text-base font-semibold text-slate-900 dark:text-white">
                     Data Centre Infrastructure
                   </h3>
@@ -68,6 +83,13 @@ export default function Home() {
                   </p>
                 </div>
                 <div className="rounded-[12px] border border-slate-200/80 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/60">
+                  <Image
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=320&q=80"
+                    alt="Software code and dashboards on multiple monitors"
+                    width={320}
+                    height={200}
+                    className="mb-4 h-40 w-full rounded-[10px] object-cover"
+                  />
                   <h3 className="text-base font-semibold text-slate-900 dark:text-white">
                     Software &amp; Licensing
                   </h3>
@@ -77,6 +99,13 @@ export default function Home() {
                   </p>
                 </div>
                 <div className="rounded-[12px] border border-slate-200/80 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/60">
+                  <Image
+                    src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=320&q=80"
+                    alt="IT professionals collaborating around a laptop in an office"
+                    width={320}
+                    height={200}
+                    className="mb-4 h-40 w-full rounded-[10px] object-cover"
+                  />
                   <h3 className="text-base font-semibold text-slate-900 dark:text-white">Managed IT Services</h3>
                   <p className="mt-2 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                     Operational support, monitoring and infrastructure management for organisations requiring ongoing IT service
@@ -125,16 +154,60 @@ export default function Home() {
                 </h2>
               </div>
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
-                {["Education", "Healthcare", "Financial Services", "Public Sector", "Enterprise Technology", "Energy & Utilities"].map(
-                  (item) => (
-                    <div
-                      key={item}
-                      className="rounded-[12px] border border-slate-200/80 bg-white px-4 py-3 text-sm font-medium text-slate-900 shadow-sm dark:border-slate-800 dark:bg-slate-900/60 dark:text-slate-100"
-                    >
-                      {item}
+                {[
+                  {
+                    label: "Education",
+                    image:
+                      "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=400&q=80",
+                    alt: "Students working on laptops in an education setting",
+                  },
+                  {
+                    label: "Healthcare",
+                    image:
+                      "https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=400&q=80",
+                    alt: "Healthcare professionals in a clinical environment",
+                  },
+                  {
+                    label: "Financial Services",
+                    image:
+                      "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=400&q=80",
+                    alt: "Corporate office with financial dashboards on screens",
+                  },
+                  {
+                    label: "Public Sector",
+                    image:
+                      "https://images.unsplash.com/photo-1567784177951-6fa58317e16b?auto=format&fit=crop&w=400&q=80",
+                    alt: "Public sector building with people entering",
+                  },
+                  {
+                    label: "Enterprise Technology",
+                    image:
+                      "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80",
+                    alt: "Enterprise team collaborating in a modern office",
+                  },
+                  {
+                    label: "Energy & Utilities",
+                    image:
+                      "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=400&q=80",
+                    alt: "Energy infrastructure and power lines at sunset",
+                  },
+                ].map((industry) => (
+                  <div
+                    key={industry.label}
+                    className="overflow-hidden rounded-[12px] border border-slate-200/80 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900/60"
+                  >
+                    <Image
+                      src={industry.image}
+                      alt={industry.alt}
+                      width={400}
+                      height={220}
+                      className="h-52 w-full object-cover"
+                    />
+                    <div className="px-4 py-3 text-sm font-medium text-slate-900 dark:text-slate-100">
+                      {industry.label}
                     </div>
-                  ),
-                )}
+                  </div>
+                ))}
               </div>
             </section>
 

@@ -137,23 +137,20 @@ export default function HardwarePage() {
 
             <section aria-labelledby="hardware-cta-title" className="border-t border-slate-200 pt-12 dark:border-slate-800">
               <h2 id="hardware-cta-title" className="text-xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
-                Hardware enquiries
+                Planning a hardware refresh or workforce device rollout?
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
-                For hardware requirements, pricing or capability discussions:
-              </p>
               <div className="mt-6 flex flex-wrap gap-4">
                 <Link
                   href="/contact"
                   className="inline-flex items-center justify-center rounded-[10px] bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
                 >
-                  Request Pricing
+                  Request Hardware Pricing
                 </Link>
                 <Link
                   href="/book"
                   className="inline-flex items-center justify-center rounded-[10px] border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-900 transition-colors hover:border-slate-400 dark:border-slate-600 dark:text-slate-100 dark:hover:border-slate-500"
                 >
-                  Book Introduction Call
+                  Book Hardware Planning Call
                 </Link>
               </div>
             </section>

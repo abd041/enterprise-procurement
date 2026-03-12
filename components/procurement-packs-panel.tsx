@@ -57,8 +57,8 @@ export interface ProcurementPacksPanelProps {
  * Sitewide Procurement Packs panel. Each card opens a modal form to request the pack.
  */
 export function ProcurementPacksPanel({
-  title = "Procurement Packs",
-  description = "Request sample packs to support your tenders and procurement decisions.",
+  title = "Supplier Information",
+  description = "Request supplier information to support your tenders and procurement decisions.",
   onPackRequest,
   className = "",
   variant = "default",
@@ -119,14 +119,14 @@ export function ProcurementPacksPanel({
                     {pack.label}
                   </h3>
                   <p className="mt-3 text-sm text-slate-500 dark:text-slate-400">
-                    Request this pack and we’ll send it to your inbox.
+                    Request supplier information related to this area and we’ll send it to your inbox.
                   </p>
                   <button
                     type="button"
                     onClick={() => setOpenPackId(pack.id)}
                     className="mt-6 w-full rounded-lg bg-slate-900 px-5 py-3.5 text-sm font-semibold text-white transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100 dark:focus-visible:outline-white"
                   >
-                    Request pack
+                    Request Supplier Information
                   </button>
                 </div>
               </div>

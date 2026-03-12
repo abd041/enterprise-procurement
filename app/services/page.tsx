@@ -5,7 +5,7 @@ import { ProcurementTrustFooter, SupplierInformationPanel } from "@/sections";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "MANAGED SERVICES",
+  title: "SERVICES AND SUPPORT",
   description:
     "Enterprise managed services: deployment governance, install coordination, warranty uplifts, spares strategy and long-term support with defined SLAs and escalation for procurement-led organisations.",
   path: "/services",
@@ -45,10 +45,10 @@ export default function ServicesPage() {
   return (
     <>
       <HeroSection
-        title="MANAGED SERVICES"
+        title="SERVICES AND SUPPORT"
         subtitle="Single accountable partner for supply, install coordination and long-term support. Structured delivery governance, SLAs and operational reporting for enterprise procurement."
-        primaryAction={{ label: "Request Supplier Information", href: "/contact" }}
-        secondaryAction={{ label: "Discuss a Requirement", href: "/contact" }}
+        primaryAction={{ label: "Discuss Service Options", href: "/contact" }}
+        secondaryAction={{ label: "Book Service Call", href: "/book" }}
         backgroundImageUrl={HERO_BACKGROUND}
         heroSize="software"
       />
@@ -58,7 +58,7 @@ export default function ServicesPage() {
           <div className="space-y-16 py-12 lg:py-0">
             <section aria-labelledby="services-overview-title">
               <h2 id="services-overview-title" className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
-                MANAGED SERVICES
+                SERVICES AND SUPPORT
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
                 We provide enterprise managed services covering deployment governance, install coordination and long-term operational support.
@@ -124,7 +124,7 @@ export default function ServicesPage() {
 
             <section aria-labelledby="services-cta-title" className="border-t border-slate-200 pt-12 dark:border-slate-800">
               <h2 id="services-cta-title" className="text-xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
-                Services enquiries
+                Need a support structure for your IT environment?
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
                 For service model, support or capability discussions:
@@ -134,13 +134,13 @@ export default function ServicesPage() {
                   href="/contact"
                   className="inline-flex items-center justify-center rounded-[10px] bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white"
                 >
-                  Request Supplier Information
+                  Discuss Service Options
                 </Link>
                 <Link
                   href="/book"
                   className="inline-flex items-center justify-center rounded-[10px] border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-900 transition-colors hover:border-slate-400 dark:border-slate-600 dark:text-slate-100 dark:hover:border-slate-500"
                 >
-                  Book Introduction Call
+                  Book Service Call
                 </Link>
               </div>
             </section>

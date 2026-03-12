@@ -64,7 +64,7 @@ const ASSURANCE_FRAMEWORK_ITEMS = [
 ];
 
 const TRUST_ITEMS = [
-  { label: "Bid Office", icon: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" },
+  { label: "Commercial & Proposal Management", icon: "M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" },
   { label: "Deployment Governance", icon: "M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h3m-3 4h3m4-4h3m-3 4h3" },
   { label: "Supply Chain Assurance", icon: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" },
   { label: "Service Desk", icon: "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" },
@@ -99,10 +99,10 @@ export default function CompliancePage() {
         heroSize="logistics"
       />
 
-      {/* Section 2: Request Procurement Assurance Packs */}
+      {/* Section 2: Supplier information for procurement assurance */}
       <ProcurementPacksPanel
-        title="Request Procurement Assurance Packs"
-        description="Request sample packs to support your compliance and procurement assurance requirements."
+        title="Supplier Information for Procurement Assurance"
+        description="Request supplier information and example documentation to support your compliance and procurement assurance requirements."
         className="rounded-none! border-x-0"
         variant="refined"
       />
@@ -187,7 +187,7 @@ export default function CompliancePage() {
       {/* Section 6: Final CTA */}
       <CTASection
         title="Need Compliance Documentation for Your Tender?"
-        description="Upload compliance questions or procurement documentation requirements and our bid office will respond with structured compliance packs."
+        description="Upload compliance questions or procurement documentation requirements and our team will respond with structured compliance documentation."
         primaryAction={{ label: "Upload Compliance Questions", href: "/contact#upload" }}
         secondaryAction={{ label: "Book Procurement Call", href: "/book" }}
         variant="gradient"

@@ -1,7 +1,7 @@
 import { TrustStrip } from "./trust-strip";
 
 const SITE_TRUST_ITEMS = [
-  { label: "Bid Office" },
+  { label: "Enterprise Sales" },
   { label: "DC Solutions" },
   { label: "Deployment Ops" },
   { label: "Service Desk" },
@@ -15,7 +15,7 @@ export interface SiteTrustStripProps {
 }
 
 /**
- * Sitewide trust strip displaying: Bid Office, DC Solutions, Deployment Ops, Service Desk, Compliance.
+ * Sitewide trust strip displaying: Enterprise Sales, DC Solutions, Deployment Ops, Service Desk, Compliance.
  */
 export function SiteTrustStrip({
   title,
