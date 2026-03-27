@@ -19,6 +19,44 @@ export const metadata: Metadata = createPageMetadata({
   path: "/",
 });
 
+/**
+ * Industry cards — scenes aligned to procurement reference (laptops/classroom, clinical tech, fintech, ops centre, enterprise dev, solar field).
+ * To use your own exported assets, add JPG/WEBP files under public/industries/ and set image to e.g. "/industries/education.jpg".
+ */
+const INDUSTRIES_WE_SUPPORT = [
+  {
+    title: "Education",
+    image: "/images/education.png",
+    alt: "Students and professionals working on laptops at a shared desk in a modern learning space",
+  },
+  {
+    title: "Healthcare",
+    image: "/images/healthcare.png",
+    alt: "Doctor in a clinical setting reviewing a tablet computer",
+  },
+  {
+    title: "Financial Services",
+    image:
+      "/images/Financial%20trader%20in%20a%20modern%20office.png",
+    alt: "Financial trader working in a modern office environment",
+  },
+  {
+    title: "Public Sector",
+    image: "/images/Public%20Sector.png",
+    alt: "Public sector technology and operations environment",
+  },
+  {
+    title: "Enterprise Technology",
+    image: "/images/Enterprise%20Technology.png",
+    alt: "Enterprise technology team and systems in a modern workplace",
+  },
+  {
+    title: "Energy & Utilities",
+    image: "/images/Energy.png",
+    alt: "Energy and utilities infrastructure and technology",
+  },
+] as const;
+
 export default function Home() {
   return (
     <div className="flex flex-col">
@@ -153,58 +191,25 @@ export default function Home() {
                   INDUSTRIES WE SUPPORT
                 </h2>
               </div>
-              <div className="mt-8 grid gap-4 sm:grid-cols-3">
-                {[
-                  {
-                    label: "Education",
-                    image:
-                      "https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=400&q=80",
-                    alt: "Students working on laptops in an education setting",
-                  },
-                  {
-                    label: "Healthcare",
-                    image:
-                      "https://images.unsplash.com/photo-1584466977773-e625c37cdd50?auto=format&fit=crop&w=400&q=80",
-                    alt: "Healthcare professionals in a clinical environment",
-                  },
-                  {
-                    label: "Financial Services",
-                    image:
-                      "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=400&q=80",
-                    alt: "Corporate office with financial dashboards on screens",
-                  },
-                  {
-                    label: "Public Sector",
-                    image:
-                      "https://images.unsplash.com/photo-1567784177951-6fa58317e16b?auto=format&fit=crop&w=400&q=80",
-                    alt: "Public sector building with people entering",
-                  },
-                  {
-                    label: "Enterprise Technology",
-                    image:
-                      "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80",
-                    alt: "Enterprise team collaborating in a modern office",
-                  },
-                  {
-                    label: "Energy & Utilities",
-                    image:
-                      "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=400&q=80",
-                    alt: "Energy infrastructure and power lines at sunset",
-                  },
-                ].map((industry) => (
+              <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+                {INDUSTRIES_WE_SUPPORT.map((industry) => (
                   <div
-                    key={industry.label}
-                    className="overflow-hidden rounded-[12px] border border-slate-200/80 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900/60"
+                    key={industry.title}
+                    className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-[0_4px_24px_rgba(15,23,42,0.06)] transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-[0_20px_40px_-12px_rgba(15,23,42,0.18)] dark:border-slate-700/80 dark:bg-slate-900/40 dark:hover:shadow-[0_20px_40px_-12px_rgba(0,0,0,0.45)]"
                   >
-                    <Image
-                      src={industry.image}
-                      alt={industry.alt}
-                      width={400}
-                      height={220}
-                      className="h-52 w-full object-cover"
-                    />
-                    <div className="px-4 py-3 text-sm font-medium text-slate-900 dark:text-slate-100">
-                      {industry.label}
+                    <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-slate-100 dark:bg-slate-800">
+                      <Image
+                        src={industry.image}
+                        alt={industry.alt}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+                      />
+                    </div>
+                    <div className="border-t border-slate-100 bg-white px-4 py-3.5 dark:border-slate-700 dark:bg-slate-900/80">
+                      <h3 className="text-left text-sm font-semibold tracking-tight text-slate-900 dark:text-slate-100 sm:text-base">
+                        {industry.title}
+                      </h3>
                     </div>
                   </div>
                 ))}

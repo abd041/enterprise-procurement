@@ -17,7 +17,6 @@ const NAV_LINKS = [
 ] as const;
 
 const PRIMARY_CTAS = [
-  { href: "/contact", label: "Request Capability Statement" },
   { href: "/book", label: "Book Introduction Call" },
 ];
 
@@ -67,7 +66,7 @@ export function Header() {
           href="/"
           className="shrink-0 text-base font-semibold tracking-tight text-slate-900 dark:text-white sm:text-lg"
         >
-          Enterprise Procurement
+          IT Enterprise Supplier
         </Link>
 
         {/* Desktop: Nav dropdown + CTA buttons */}
@@ -140,12 +139,6 @@ export function Header() {
             className="rounded-xl bg-slate-900 px-5 py-3 text-sm font-bold text-white shadow-md transition-colors hover:bg-slate-800 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100"
           >
             {PRIMARY_CTAS[0].label}
-          </Link>
-          <Link
-            href={PRIMARY_CTAS[1].href}
-            className="rounded-xl border-2 border-slate-300 bg-transparent px-4 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:border-slate-400 hover:bg-slate-50 dark:border-slate-600 dark:text-slate-200 dark:hover:border-slate-500 dark:hover:bg-slate-800"
-          >
-            {PRIMARY_CTAS[1].label}
           </Link>
         </div>
 
